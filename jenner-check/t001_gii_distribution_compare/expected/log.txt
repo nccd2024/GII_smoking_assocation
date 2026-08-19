@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA demo
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote demo (18 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table gii created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC NPAR1WAY data=gii
+
+NOTE: ODS OUTPUT: KruskalWallisTest written to 'K_test'.
+NOTE: PROC CORR data=gii
+
+NOTE: DATA provname
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote provname (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table tab created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table giifigure created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=giifigure
+
+NOTE: PROC PRINT completed: 3 observations printed, 6 variables

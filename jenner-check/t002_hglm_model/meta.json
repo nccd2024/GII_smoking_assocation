@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hglm_model",
+  "source_file": "4.HGLM Model.sas",
+  "source_blob_sha": "b3bf26bd74bbc7793aafd4c80c7732879b8242c6",
+  "source_commit": "34e29ea4181cdff4158efa42d409aec925f9a00c",
+  "notes": "Runs the paper's PROC GLIMMIX hierarchical generalized linear model (binary smoking outcome, weighted, random intercept by province, method=laplace) with the full covariate list and post-model odds-ratio transform preserved unmodified from the original. Data source swapped from the original's LIBNAME-based temp.demo to an inline DATALINES sample (30 rows, stratified across the 3 provinces and smoking status) drawn from the repo's own demo.sas7bdat (explicitly simulated data per the repo README, n=300 total). With 39 covariates fit against 30 rows the parameter estimates are extreme (as the repo README itself warns demo-data results 'may appear unusual'); this is expected small-sample/near-separation behavior, not a defect introduced by the bundle."
+}

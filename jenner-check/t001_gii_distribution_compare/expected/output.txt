@@ -1,0 +1,73 @@
+                                                  The MEANS Procedure
+
+ Variable           Mean        Minimum        Maximum        Std Dev        N
+ -----------------------------------------------------------------------------
+ gii           4.0657824      1.5094743      8.6153067      2.9250567        6
+ -----------------------------------------------------------------------------
+
+                              The NPAR1WAY Procedure                               
+                   Wilcoxon Scores (Rank Sums) for Variable gii                    
+
+georegion         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+---------  --------  -------------  -----------------  ----------------  ----------
+East              2         7.0000             7.0000            2.1600      3.5000
+West              4        14.0000            14.0000            2.1600      3.5000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         0.0000
+DF                      1
+Pr > Chi-Square    1.0000
+P Value            1.0000
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                   7.0000
+Expected Under H0                   7.0000
+Std Dev Under H0                    2.1602
+Z                                   0.0000
+Two-Sided Pr > |Z|                  1.0000
+P Value                             1.0000
+Exact Two-Sided Pr >= |S - Mean|    1.0000
+
+                    The CORR Procedure
+                     2 Variables:    gii   mean_avgincom
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+gii                   3   4.80284   3.44855  14.40852   1.90097   8.61531
+mean_avgincom         3  21.28524   6.44770  63.85571  14.09497  26.55307
+   Spearman Correlation Coefficients, N = 3
+          Prob > |r| under H0: Rho=0
+                 gii  mean_avgincom
+--------  --------  --------
+gii        1.00000  -0.50000
+              .       0.6667
+mean_avgincom  -0.50000   1.00000
+            0.6667      .
+                    The CORR Procedure
+                     2 Variables:    gii   mean_avgincom
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+gii                   3   3.32873   2.80493    9.98618   1.50947   6.55900
+mean_avgincom         3  48.09778  18.01938  144.29335  33.08754  68.08158
+   Spearman Correlation Coefficients, N = 3
+          Prob > |r| under H0: Rho=0
+                 gii  mean_avgincom
+--------  --------  --------
+gii        1.00000  -0.50000
+              .       0.6667
+mean_avgincom  -0.50000   1.00000
+            0.6667      .
+                            GII and mean disposable income by province and rural/urban split
+
+provid  provname     rural_gii  rural_avgincom     urban_gii  urban_avgincom
+     2  PROV2     1.9009654381   23.2076733333  1.5094742925   43.1242266667
+     1  PROV1     3.8922455388        26.55307  1.9177054579        68.08158
+     3  PROV3     8.6153067249        14.09497  6.5589970242        33.08754
+
