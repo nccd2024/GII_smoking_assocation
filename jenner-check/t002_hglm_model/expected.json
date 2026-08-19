@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T11:05:00Z",
+  "_captured_run_id": "r_08d72fd6726b4fd39887d5dc9108f2cc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote demo (30 rows, 44 columns).",
+    "NOTE: PROC GLIMMIX data=demo",
+    "NOTE: ODS OUTPUT: ParameterEstimates written to 'model_result2'.",
+    "NOTE: PROC PRINT completed: 41 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_gii_distribution_compare",
+  "source_file": "1.GII distribution and compare.sas",
+  "source_blob_sha": "72a5d6b7bd977a180069dcd0edffe7687405723f",
+  "source_commit": "34e29ea4181cdff4158efa42d409aec925f9a00c",
+  "notes": "Computes GII distribution stats (PROC MEANS), tests regional GII differences (PROC NPAR1WAY Wilcoxon/Kruskal-Wallis), Spearman correlation of GII vs disposable income by rural/urban (PROC CORR), and a province-level rural/urban comparison table (PROC SQL joins + PROC PRINT), preserved verbatim from the original. Data source swapped from the original's LIBNAME-based temp.demo to an inline DATALINES sample drawn from the repo's own demo.sas7bdat (explicitly simulated data per the repo README, n=300 total; here 18 representative rows across the 3 provinces x rural/urban strata). The trailing ODS GRAPHICS / PROC SGPLOT / PROC TEMPLATE + PROC SGRENDER block (which writes PDF plots to a local folder path) was dropped since bundles have no writable output folder; replaced with a PROC PRINT of the final joined table so the run has visible listing output."
+}
